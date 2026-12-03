@@ -38,4 +38,4 @@ Kazakh · Russian · English
 
 ## Contact
 
-[damirzarkeshh@gmail.com] · [Damir_Zarkesh] · [www.linkedin.com/in/damir-zarkesh-6bb451404]
+[Email: damirzarkeshh@gmail.com] · [Telegram: Damir_Zarkesh] · [LinkedIn: www.linkedin.com/in/damir-zarkesh-6bb451404]
